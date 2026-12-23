@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="sr-Latn-ME">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Administracija | KROJ</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../zajednicko/admin.css">
+<style>:root{--pap:#f8f6f2;--pov:#e9e2d8;--tin:#1d1815;--tih:#6d635a;--crt:#d9d1c5;--akc:#1d1815;--na-akc:#f8f6f2;--gre:#9c2f1c;--tek:'Hanken Grotesk',sans-serif;--bok:#1d1815;--na-bok:#f8f6f2;--bok-a:#e9e2d8;--bok-t:#1d1815;--gra:#7a4a2a;--rk:2px;--rk2:3px;--log:400 32px Marcellus;--nas-t:400 1px Marcellus}</style>
+</head>
+<body>
+<noscript>Za administraciju uključi JavaScript.</noscript>
+<script type="module">
+import { administracija } from '../zajednicko/admin.js'
+import { radnja, proizvodi } from './podaci.js'
+administracija({ radnja, proizvodi })
+</script>
+</body>
+</html>
